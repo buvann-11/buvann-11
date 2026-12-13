@@ -17,7 +17,7 @@ AI Developer Intern, VS Corp (2026): built LLM applications and a document-based
 
 ### Outside code
 
-Toastmasters · Badminton
+Toastmasters
 
 ### Find me
 
