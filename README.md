@@ -1,11 +1,13 @@
 ## Hi, I'm Buvann
 
-M.Tech student in Computer Science, working on machine learning and algorithms.
+I'm doing my M.Tech in Computer Science, and most of my time goes into machine learning and algorithms.
 
-- Building projects in machine learning and natural language processing
-- Practising data structures and algorithms
-- Writing at [Steady State](https://buvann.substack.com)
+I believe the best way to learn something is to build it. Most of the repos here started as me trying to understand one idea properly, step by step. Some of them grew into full projects.
 
-**Tools:** Python · scikit-learn · pandas · XGBoost · Flask · Apple MLX · JavaScript · TypeScript · Git
+A bit more about me:
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/buvann) · [Substack](https://buvann.substack.com)
+- Telugu is my mother tongue, so I enjoy building things that work for Telugu
+- I play badminton whenever I get the chance
+- I write about computer science and everyday life on [Steady State](https://buvann.substack.com)
+
+Always happy to talk about ML, algorithms or anything I'm learning. You can find me on [LinkedIn](https://www.linkedin.com/in/buvann).
